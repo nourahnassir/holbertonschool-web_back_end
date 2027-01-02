@@ -1,9 +1,4 @@
-export default function getSumOfArguments(...args) {
-  let total = 0;
-
-  for (const arg of args) {
-    total += arg;
-  }
-
-  return total;
+export default function getSumOfHoods(initialNumber, expansion1989 = 89, expansion2019 = 19) {
+  return initialNumber + expansion1989 + expansion2019;
 }
+
